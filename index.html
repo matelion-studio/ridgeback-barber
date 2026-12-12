@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ridgeback Barber Co. | Barbershop in Lawrenceville, Pittsburgh</title>
+  <meta name="description" content="Fades, classic cuts, beard work and hot towel straight razor shaves on Butler Street in Lawrenceville, Pittsburgh. Request your appointment online in under a minute.">
+  <meta name="theme-color" content="#14213A">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Ridgeback Barber Co. | Lawrenceville, Pittsburgh">
+  <meta property="og:description" content="Fades, classic cuts, beard work and hot towel shaves on Butler Street. Request your appointment online.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!--
+    CONCEPT SITE (Matelion Studio, Start package): Ridgeback Barber Co. is a fictional shop.
+    Start scope: 1 page, 1 language, appointment request form, map, basic SEO, WCAG 2.2 AA.
+    Before launch, replace: shop name, address, phone, barbers, photos,
+    and the sample reviews (use real Google reviews only). Remove the noindex meta.
+    The request form sends through Web3Forms once SETTINGS.web3formsKey is set in script.js;
+    with an empty key it runs in demo mode. Live availability / calendar sync = Business package.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Ridgeback Barber Co.",
+    "telephone": "+1-412-555-0148",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4100 Butler St",
+      "addressLocality": "Pittsburgh",
+      "addressRegion": "PA",
+      "postalCode": "15201",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Friday"],"opens":"09:00","closes":"19:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"09:00","closes":"20:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"17:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"15:00"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#top" aria-label="Ridgeback Barber Co. home">
+        <span class="wm-main">Ridgeback</span>
+        <span class="wm-sub">Barber Co. &nbsp;Est. 2011</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#services">Services &amp; prices</a>
+        <a href="#barbers">Barbers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Hours &amp; location</a>
+        <a class="btn btn-tan btn-sm" href="#book">Request a time</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span>Sharp cuts.</span>
+            <span>Hot towels.</span>
+            <span>No guesswork.</span>
+          </h1>
+          <p class="hero-lede">Fades, classic cuts, beard work and straight razor shaves on Butler Street since 2011. Pick your barber and your time, and walk in knowing exactly what you'll pay.</p>
+          <div class="hero-actions">
+            <a class="btn btn-tan" href="#book">Request an appointment</a>
+            <a class="btn btn-ghost" href="tel:+14125550148">Call (412) 555-0148</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Today</dt><dd id="today-hours">Open 9 am to 7 pm</dd></div>
+            <div><dt>Walk-ins</dt><dd>Welcome when a chair is free</dd></div>
+            <div><dt>Rated</dt><dd>4.9 on Google, 600+ reviews</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-photo">
+          <img src="barber-chair.jpg" alt="Black leather barber chair in front of a brick wall" width="1100" height="1300">
+          <a class="next-chair" href="#visit" id="open-status">
+            <span class="nc-label" id="nc-label">Open now</span>
+            <strong class="nc-time" id="nc-time">Until 7 pm</strong>
+            <span class="nc-who">4100 Butler St</span>
+          </a>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="services-title">Services &amp; prices</h2>
+          <p>Every cut includes a consultation, hot towel finish and a neck shave with a straight razor. Prices are per person, tax included. Tap any service to request it.</p>
+        </div>
+        <div class="board" id="price-board"><!-- filled by script.js --></div>
+        <p class="board-note">Veterans and first responders get $5 off any haircut with ID.</p>
+      </div>
+    </section>
+
+    <!-- BARBERS -->
+    <section class="barbers" id="barbers" aria-labelledby="barbers-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="barbers-title">The barbers</h2>
+          <p>Four chairs, four specialists. Ask for the same barber every time and they'll remember the haircut you like.</p>
+        </div>
+        <ul class="barber-list" id="barber-list"><!-- filled by script.js --></ul>
+      </div>
+    </section>
+
+    <!-- WORK STRIP -->
+    <section class="work" aria-label="Inside the shop">
+      <div class="work-strip">
+        <img src="barber-cutting.jpg" alt="Barber cutting a client's hair with scissors" loading="lazy">
+        <img src="barber-client.jpg" alt="Client sitting in a barber's chair" loading="lazy">
+        <img src="barber-tools.jpg" alt="Clippers, scissors, comb and grooming products on a slate board" loading="lazy">
+        <img src="barber-apron.jpg" alt="Barber in a denim apron blow-drying a client's hair" loading="lazy">
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="book" aria-labelledby="book-title">
+      <div class="wrap">
+        <div class="section-head on-dark">
+          <h2 id="book-title">Request an appointment</h2>
+          <p>Choose a service, a barber and the time that suits you. We text you to confirm within an hour while the shop is open. If that time is taken, we offer the closest one.</p>
+        </div>
+
+        <div class="booker">
+          <ol class="steps" aria-label="Request progress">
+            <li data-step="1" class="is-current"><button type="button" data-goto="1"><span class="st-n">1</span><span class="st-t">Service</span><span class="st-v" id="sum-service">Not chosen</span></button></li>
+            <li data-step="2"><button type="button" data-goto="2" disabled><span class="st-n">2</span><span class="st-t">Barber</span><span class="st-v" id="sum-barber">Not chosen</span></button></li>
+            <li data-step="3"><button type="button" data-goto="3" disabled><span class="st-n">3</span><span class="st-t">Date &amp; time</span><span class="st-v" id="sum-time">Not chosen</span></button></li>
+            <li data-step="4"><button type="button" data-goto="4" disabled><span class="st-n">4</span><span class="st-t">Your details</span><span class="st-v" id="sum-details">&nbsp;</span></button></li>
+          </ol>
+
+          <div class="panel">
+            <!-- STEP 1 -->
+            <div class="pane" data-pane="1">
+              <h3 class="pane-title">What are we doing today?</h3>
+              <div class="service-picker" id="service-picker" role="radiogroup" aria-label="Service"></div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="pane" data-pane="2" hidden>
+              <h3 class="pane-title">Who's cutting?</h3>
+              <div class="barber-picker" id="barber-picker" role="radiogroup" aria-label="Barber"></div>
+              <div class="pane-nav"><button class="btn btn-text" type="button" data-goto="1">Back</button></div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="pane" data-pane="3" hidden>
+              <h3 class="pane-title">When suits you?</h3>
+              <div class="datetime">
+                <div class="cal" id="cal">
+                  <div class="cal-head">
+                    <button type="button" class="cal-nav" id="cal-prev" aria-label="Previous month">‹</button>
+                    <strong id="cal-month" aria-live="polite">Month</strong>
+                    <button type="button" class="cal-nav" id="cal-next" aria-label="Next month">›</button>
+                  </div>
+                  <div class="cal-dow" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+                  <div class="cal-grid" id="cal-grid" role="grid"></div>
+                  <p class="cal-legend">Greyed-out days: the shop or your barber is off.</p>
+                </div>
+                <div class="slots">
+                  <p class="slots-day" id="slots-day">Choose a day to see the times.</p>
+                  <div id="slots"></div>
+                </div>
+              </div>
+              <div class="pane-nav"><button class="btn btn-text" type="button" data-goto="2">Back</button></div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="pane" data-pane="4" hidden>
+              <h3 class="pane-title">Who's coming in?</h3>
+              <form id="details-form" novalidate>
+                <div class="field">
+                  <label for="f-name">Full name</label>
+                  <input id="f-name" name="name" autocomplete="name" required>
+                  <p class="err" id="e-name"></p>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="f-phone">Mobile number</label>
+                    <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(412) 555-0100" required>
+                    <p class="hint">We text you here to confirm.</p>
+                    <p class="err" id="e-phone"></p>
+                  </div>
+                  <div class="field">
+                    <label for="f-email">Email</label>
+                    <input id="f-email" name="email" type="email" autocomplete="email" required>
+                    <p class="err" id="e-email"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-notes">Anything your barber should know? <span class="opt">Optional</span></label>
+                  <textarea id="f-notes" name="notes" rows="3" placeholder="e.g. Mid fade, keep the length on top. Bringing a reference photo."></textarea>
+                </div>
+                <div class="review-box" id="review-box"></div>
+                <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <label class="check">
+                  <input type="checkbox" id="f-policy" required>
+                  <span>I understand that cancelling with less than 24 hours' notice or not showing up is charged 50% of the service.</span>
+                </label>
+                <p class="err" id="e-policy"></p>
+                <p class="err" id="e-send" role="alert"></p>
+                <div class="pane-nav">
+                  <button class="btn btn-text" type="button" data-goto="3">Back</button>
+                  <button class="btn btn-tan" type="submit" id="submit-btn">Send request</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- CONFIRMED -->
+            <div class="pane" data-pane="done" hidden>
+              <div class="confirm" id="confirm" tabindex="-1"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- REVIEWS (sample content: replace with real Google reviews before launch) -->
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="reviews-title">What the regulars say</h2>
+          <p>4.9 average from 600+ Google reviews.</p>
+        </div>
+        <div class="quotes">
+          <blockquote>
+            <p>Been seeing Marcus every three weeks for six years. Never once had to explain what I want. Best skin fade in the city, period.</p>
+            <footer>Chris D., Lawrenceville</footer>
+          </blockquote>
+          <blockquote>
+            <p>Got a cut and hot towel shave before my wedding. Hot towel shave from Dante was the most relaxed I'd been all month. Booked my groomsmen the same day.</p>
+            <footer>Anthony R., Bloomfield</footer>
+          </blockquote>
+          <blockquote>
+            <p>Requesting a time takes thirty seconds, they text back fast, and the price on the site is the price you pay. My son actually asks to go now.</p>
+            <footer>Kevin M., Polish Hill</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / POLICIES -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <h2 id="faq-title">Good to know</h2>
+          <p>Shop rules, the short version.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do you take walk-ins?</summary>
+            <p>Yes, whenever a chair is open. Saturdays fill up fast, so request a time ahead if you can.</p>
+          </details>
+          <details>
+            <summary>What if I'm running late?</summary>
+            <p>We hold your chair for 10 minutes. After that we may need to shorten the service or move you to the next open slot.</p>
+          </details>
+          <details>
+            <summary>How do I cancel or reschedule?</summary>
+            <p>Reply to your confirmation text or call the shop. With at least 24 hours' notice it's free. Later than that, or a no-show, is charged 50% of the service.</p>
+          </details>
+          <details>
+            <summary>How do I pay, and do you take tips?</summary>
+            <p>We take all major cards, Apple Pay, Google Pay and cash. Tips are appreciated and go 100% to your barber; 15–20% is typical.</p>
+          </details>
+          <details>
+            <summary>Where do I park?</summary>
+            <p>Metered street parking on Butler Street, plus a free lot behind the shop on 41st Street after 6 pm and all day Sunday.</p>
+          </details>
+          <details>
+            <summary>Do you sell gift cards?</summary>
+            <p>Yes, in any amount, at the front desk or by phone. They never expire.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <h2 id="visit-title">Come see us</h2>
+          <address>
+            4100 Butler St<br>
+            Pittsburgh, PA 15201
+          </address>
+          <p class="visit-contact">
+            <a href="tel:+14125550148">(412) 555-0148</a><br>
+            <a href="mailto:chair@ridgebackbarber.com">chair@ridgebackbarber.com</a>
+          </p>
+          <table class="hours" aria-label="Opening hours">
+            <tbody id="hours-body"></tbody>
+          </table>
+          <a class="btn btn-navy" href="#book">Request an appointment</a>
+        </div>
+        <div class="map">
+          <iframe title="Map showing Ridgeback Barber Co. on Butler Street, Pittsburgh" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Butler+St+%26+41st+St,+Pittsburgh,+PA+15201&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="wrap footer-inner">
+      <div>
+        <span class="wm-main small">Ridgeback</span>
+        <p>Barber Co. Lawrenceville, Pittsburgh.</p>
+      </div>
+      <nav aria-label="Social">
+        <a href="#" rel="noopener">Instagram</a>
+        <a href="#" rel="noopener">Facebook</a>
+        <a href="#" rel="noopener">Google reviews</a>
+      </nav>
+      <p class="fine">Concept project by Matelion Studio. Ridgeback Barber Co. is a fictional shop.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-book">
+    <a class="btn btn-tan" href="#book">Request an appointment</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

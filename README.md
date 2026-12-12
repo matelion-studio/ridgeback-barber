@@ -4,6 +4,7 @@
 
 **Concept website for a neighbourhood barbershop in Pittsburgh, built in the scope of the Start package: one page, a clear price list, the opening hours and an appointment request in four steps.**
 
+- **Live demo:** [matelion-studio.github.io/ridgeback-barber](https://matelion-studio.github.io/ridgeback-barber/)
 - **Case study:** [matelionstudio.com/work/ridgeback-barber-co](https://matelionstudio.com/work/ridgeback-barber-co)
 - **Status:** Concept. The shop, the barbers, the prices, the ratings and the contact details are invented. Photos: Unsplash.
 - **Built by:** [Matelion Studio](https://matelionstudio.com)
